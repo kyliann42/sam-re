@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            background-color: #1c1b1b;
+            color: #f8f9fa;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .carte {
+            /* Largeur fixe, centrage, bordure */
+            border: 2px solid rgb(79, 16, 91);
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            background-color: #2e2e2e;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+            width: 300px;
+        }
+
+        .photo {
+            /* Image ronde, centrée */
+            border-radius: 50%;
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto 20px;
+        }
+
+        .bouton {
+            /* Style des boutons de contact */
+            
+
+            color: #a259ff;
+            font-weight: 500;
+            transition: all 0.2s;
+            border: 2px solid #7c3aed;
+            border-radius: 0.4rem;
+            padding: 0.4rem 1.2rem;
+            background: transparent;
+            margin: 0.3rem;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+       
+    </style>
+</head>
+
+<body>
+    <div class="carte">
+        <img class="photo" src="cmoiwsh.png" alt="Photo de profil">
+        <h2>Kyliann Victor</h2>
+        <p>Développeur Web</p>
+        <div class="contact">
+            <a href="https://mail.google.com/mail/u/0/?pli=1#inbox?compose=XBcJlFSxJJsmDPDxBHNvHGNsZPGTPDgbcJsMgnXNwCrbnqwnLgWhTwZdFqhXrxfGNxGqCDSrbWtkfxTG" class="bouton">Email</a>
+            <a href="https://www.linkedin.com/in/kyliann-victor-502893342/" class="bouton" target="_blank">LinkedIn</a>
+        </div>
+    </div>
+</body>
+
+</html>
